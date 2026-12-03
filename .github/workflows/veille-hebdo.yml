@@ -2,13 +2,33 @@ name: Rapport hebdomadaire veille edu-nc.gouv.cd
 
 on:
   schedule:
-    # Chaque lundi à 6h UTC (= 7h à Kinshasa)
-    - cron: "0 6 * * 1"
-  workflow_dispatch: {}
+    # GitHub retarde souvent les passages programmés (parfois de plusieurs heures).
+    # On lance donc plusieurs essais dès la nuit de dimanche à lundi (heure UTC ; Kinshasa = UTC+1) :
+    # 00:23, 02:23, 04:23, 06:23 et 09:23 le lundi, plus un dernier essai le mardi.
+    # Le premier qui passe envoie le rapport ; les suivants ne font rien.
+    - cron: "23 0 * * 1"
+    - cron: "23 2 * * 1"
+    - cron: "23 4 * * 1"
+    - cron: "23 6 * * 1"
+    - cron: "23 9 * * 1"
+    - cron: "23 6 * * 2"
+  workflow_dispatch:
+    inputs:
+      apercu:
+        description: "Aperçu de la semaine en cours (laisser décoché pour recevoir la semaine précédente)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: veille-hebdo
+  cancel-in-progress: false
 
 jobs:
   rapport-hebdo:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -29,4 +49,21 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
-        run: python scan_site.py weekly
+        run: python scan_site.py weekly ${{ inputs.apercu && '--apercu' || '' }}
+
+      - name: Noter que le rapport de la semaine est parti
+        if: ${{ !inputs.apercu }}
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python scan_site.py mark-weekly-sent
+            git add state.json
+            git diff --staged --quiet && exit 0
+            git commit -q -m "Rapport hebdomadaire envoyé [skip ci]"
+            if git push -q origin main; then exit 0; fi
+            sleep 5
+          done
+          exit 1
