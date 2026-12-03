@@ -1251,19 +1251,47 @@ def run_scan():
     finish_run(state, events, analyses)
 
 
+def last_week_key():
+    """Identifiant de la semaine précédente (date de son lundi), ex. 2026-11-23."""
+    now = now_utc()
+    monday = (now - timedelta(days=now.weekday())).replace(hour=0, minute=0, second=0, microsecond=0)
+    return (monday - timedelta(days=7)).date().isoformat()
+
+
 def run_weekly_report():
     state = load_state()
-    preview = (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
-               or "--apercu" in sys.argv)
+    preview = "--apercu" in sys.argv
+    key = last_week_key()
+
+    # Plusieurs passages de secours sont programmés le lundi (GitHub en saute parfois) :
+    # si le rapport de la semaine est déjà parti, les suivants ne font rien.
+    if (not preview and os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+            and state.get("weekly_last_sent") == key):
+        print(f"Rapport de la semaine du {key} déjà envoyé : rien à faire.")
+        return
+
     report = build_weekly_report(state, preview=preview)
     subject = "📊 [Veille edu-nc.gouv.cd] Rapport hebdomadaire"
     if preview:
         subject += " (aperçu de la semaine en cours)"
     send_email(subject, report)
 
+    if not preview:
+        state["weekly_last_sent"] = key
+        save_state(state)
+
+
+def mark_weekly_sent():
+    """Enregistre que le rapport de la semaine précédente est parti (sur l'état le plus récent)."""
+    state = load_state()
+    state["weekly_last_sent"] = last_week_key()
+    save_state(state)
+
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "weekly":
         run_weekly_report()
+    elif len(sys.argv) > 1 and sys.argv[1] == "mark-weekly-sent":
+        mark_weekly_sent()
     else:
         run_scan()
