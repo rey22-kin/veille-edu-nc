@@ -1,75 +1,75 @@
 {
  "seen_urls": [
-  "https://edu-nc.gouv.cd/actualites/ecocitoyennete-kinshasa-mont-amba-lance-une-vaste-campagne-d-assainissement-pour-la-salubrite-dans-les-etablissements-scolaires",
-  "https://edu-nc.gouv.cd/actualites/kasai-central-et-kasai-oriental-le-gouvernement-renforce-la-mise-en-uvre-des-cantines-scolaires-pilotes",
-  "https://edu-nc.gouv.cd/actualites/paaf-debut-de-la-campagne-de-recrutement-de-2-500-enseignantes-du-secondaire-fondee-sur-le-merite-et-la-promotion-de-la-representation-feminine",
-  "https://edu-nc.gouv.cd/actualites/kasai-central-le-paaf-sensibilise-les-autorites-politico-administratives-et-les-leaders-communautaires-a-l-education-et-l-autonomisation-des-filles",
-  "https://edu-nc.gouv.cd/actualites/rdc-le-minedu-nc-mobilise-ses-cadres-autour-de-l-appropriation-institutionnelle-de-l-application-educ-app",
-  "https://edu-nc.gouv.cd/actualites/semaine-du-climat-le-vice-ministre-theodore-kazadi-renforce-l-engagement-des-eleves-pour-la-protection-de-l-environnement",
-  "https://edu-nc.gouv.cd/actualites/vers-une-approche-ecole-sante-pour-un-environnement-scolaire-sain-et-protecteur",
-  "https://edu-nc.gouv.cd/actualites/perse-les-eleves-et-enseignants-de-l-ecole-primaire-st-georges-a-kintambo-sensibilises-aux-violences-basees-sur-le-genre",
-  "https://edu-nc.gouv.cd/actualites/sankuru-2-le-directeur-provincial-sensibilise-les-eleves-au-role-des-clubs-de-veille-citoyenne",
-  "https://edu-nc.gouv.cd/actualites/paaf-theodore-kazadi-muayila-appelle-a-une-gestion-transparente-et-rigoureuse-des-fonds-alloues-au-kasai",
-  "https://edu-nc.gouv.cd/actualites/prescolaire-validation-technique-du-referentiel-des-competences-des-enseignants",
-  "https://edu-nc.gouv.cd/actualites/ituri-1-des-etablissements-scolaires-dotes-des-dispositifs-de-lavage-des-mains-pour-lutter-contre-ebola",
-  "https://edu-nc.gouv.cd/actualites/rentree-scolaire-a-kintambo-la-sous-division-rappelle-aux-chefs-d-etablissements-leurs-responsabilites",
-  "https://edu-nc.gouv.cd/actualites/kasai-oriental-2-les-acteurs-educatifs-de-kabeya-kamuanga-1-appeles-au-strict-respect-des-instructions-officielles-sur-les-frais-scolaires-et-les-evaluations-certificatives",
-  "https://edu-nc.gouv.cd/actualites/projet-de-loi-des-finances-le-gouvernement-prevoit-d-etendre-la-gratuite-de-l-enseignement-aux-7e-et-8e-annees-des-2027-2028",
-  "https://edu-nc.gouv.cd/actualites/haut-katanga-1-lancement-des-clubs-de-veille-citoyenne-a-likasi-1",
-  "https://edu-nc.gouv.cd/actualites/tshangu-lancement-de-la-campagne-pilote-de-recrutement-des-enseignantes-du-secondaire",
-  "https://edu-nc.gouv.cd/actualites/gouvernance-des-enseignants-competences-numeriques-et-formation-initiale-au-prescolaire-au-c-ur-des-echanges-entre-le-secretaire-general-juvenal-sanga-kaubo-et-une-delegation-de-rtia",
-  "https://edu-nc.gouv.cd/actualites/journee-mondiale-de-l-alimentation-la-rdc-entend-etendre-le-programme-de-cantines-scolaires-sur-l-ensemble-du-territoire-d-ici-2029",
-  "https://edu-nc.gouv.cd/actualites/genre-et-education-la-devc-renforce-les-capacites-des-acteurs-educatifs-sur-la-planification-et-la-gestion-des-programmes-de-scolarisation-des-filles",
-  "https://edu-nc.gouv.cd/actualites/peqip-les-experts-evaluent-l-etat-d-avancement-des-chantiers-scolaires-et-d-ouvrages-wash-au-kasai-oriental",
-  "https://edu-nc.gouv.cd/actualites/kalemie-le-secretaire-general-juvenal-sanga-kaubo-a-officiellement-lance-la-distribution-des-fournitures-et-kits-scolaires-aux-eleves-du-tanganyika",
-  "https://edu-nc.gouv.cd/actualites/rdc-raissa-malu-lance-la-reflexion-strategique-sur-la-mise-en-place-des-instituts-de-formation-aux-metiers-de-l-enseignement",
-  "https://edu-nc.gouv.cd/actualites/gouvernement-scolaire-elue-premiere-ministre-a-lestonac-mobokoli-clarissa-siazo-est-l-illustration-parfaite-du-leadership-feminin-a-l-ecole",
-  "https://edu-nc.gouv.cd/actualites/mbanza-ngungu-le-perse-evalue-l-application-de-trois-reformes-majeures-dans-les-ecoles",
-  "https://edu-nc.gouv.cd/actualites/kasai-central-une-mission-du-peqip-inspecte-les-travaux-de-construction-de-six-infrastructures-scolaires-et-wash-a-kananga",
-  "https://edu-nc.gouv.cd/actualites/epreuves-certificatives-2026-2027-kinshasa-mont-amba-prone-un-controle-rigoureux-et-equitable-des-dossiers-des-candidats-finalistes",
-  "https://edu-nc.gouv.cd/actualites/lycee-mgr-shaumba-felix-tshisekedi-concretise-son-engagement-avec-deux-bus-et-une-centaine-d-ordinateurs",
-  "https://edu-nc.gouv.cd/actualites/kisantu-le-minedu-nc-lance-un-atelier-strategique-d-elaboration-de-modules-de-formation-sur-l-utilisation-efficace-des-manuels-scolaires-du-domaine-d-apprentissage-des-sciences",
-  "https://edu-nc.gouv.cd/actualites/rdc-le-peqip-deploie-le-mecanisme-de-gestion-des-plaintes-au-kasai",
-  "https://edu-nc.gouv.cd/actualites/budget-2027-devant-le-senat-raissa-malu-sollicite-plus-de-5-118-milliards-de-francs-congolais-pour-l-education-nationale",
-  "https://edu-nc.gouv.cd/actualites/kisantu-lancement-des-travaux-de-l-elaboration-de-la-strategie-nationale-de-l-enseignement-technique-et-professionnel-2027-2036",
-  "https://edu-nc.gouv.cd/actualites/education-en-situation-de-crise-a-geneve-raissa-malu-portera-la-voix-des-enfants-affectes-par-les-conflits",
-  "https://edu-nc.gouv.cd/actualites/kasai-les-autorites-et-les-leaders-communautaires-mobilises-pour-la-reussite-du-projet-paaf",
-  "https://edu-nc.gouv.cd/actualites/kinshasa-mont-amba-onze-ecoles-s-engagent-dans-les-clubs-de-veille-citoyenne",
-  "https://edu-nc.gouv.cd/actualites/bonne-gouvernance-le-secretaire-general-mobilise-les-chefs-des-services-centraux-sur-la-gestion-axee-sur-les-resultats",
-  "https://edu-nc.gouv.cd/actualites/bourses-paaf-des-filles-au-kasai-le-vice-ministre-theodore-kazadi-a-tshikapa-pour-evaluer-l-etat-d-avancement-du-dispositif-mis-en-uvre-par-le-projet",
-  "https://edu-nc.gouv.cd/actualites/rapport-semestriel-de-redevabilite-janvier-juin-2026-le-reajustement-de-la-prime-de-gratuite-pour-plusieurs-milliers-d-enseignants-parmi-les-realisations-semestrielles",
-  "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-le-sg-juvenal-sanga-kaubo-lance-la-revision-des-descriptifs-de-postes-des-bureaux-gestionnaires",
-  "https://edu-nc.gouv.cd/actualites/kongo-central-1-le-diprocope-presente-le-numerique-comme-un-levier-de-la-maitrise-des-effectifs-et-de-la-securisation-de-la-paie-des-enseignants",
-  "https://edu-nc.gouv.cd/actualites/sankuru-2-la-dinacope-renforce-les-capacites-de-ses-equipes-sur-le-controle-physique-digitalise",
-  "https://edu-nc.gouv.cd/actualites/rdc-a-mbanza-ngungu-les-experts-et-acteurs-du-livre-scolaire-reunis-pour-actualiser-la-politique-nationale-des-manuels-scolaires",
-  "https://edu-nc.gouv.cd/actualites/concours-international-du-conte-de-noel-deux-eleves-du-lycee-liziba-de-kinshasa-font-rayonner-la-rdc",
-  "https://edu-nc.gouv.cd/actualites/etat-de-la-nation-la-gratuite-de-l-enseignement-etendue-aux-7e-et-8e-annees-des-la-rentree-scolaire-2027-annonce-du-president-de-la-republique",
-  "https://edu-nc.gouv.cd/actualites/rdc-20-760-eleves-evalues-dans-le-cadre-de-la-deuxieme-evaluation-nationale-des-acquis-scolaires",
   "https://edu-nc.gouv.cd/actualites/enseignement-technique-et-professionnel-cinq-documents-normatifs-valides-pour-ameliorer-l-organisation-et-la-qualite-de-l-education",
-  "https://edu-nc.gouv.cd/actualites/kwilu-2-elections-et-installation-des-comites-des-clubs-de-veille-citoyenne-dans-des-etablissements-scolaires",
-  "https://edu-nc.gouv.cd/actualites/rapport-semestriel-de-redevabilite-janvier-juin-2026",
-  "https://edu-nc.gouv.cd/actualites/partenariat-le-ministere-de-l-education-nationale-et-l-afd-accelerent-leurs-projets-educatifs-en-vue-d-obtenir-les-resultats-escomptes",
-  "https://edu-nc.gouv.cd/actualites/ecw-2026-raissa-malu-defend-une-approche-integree-pour-garantir-la-continuite-de-l-education-en-situation-de-crise",
-  "https://edu-nc.gouv.cd/actualites/agora-conference-2026-raissa-malu-mise-sur-le-lien-entre-education-electricite-et-transformation-numerique",
-  "https://edu-nc.gouv.cd/actualites/onu-de-l-acces-a-l-ecole-a-la-qualite-des-apprentissages-la-rdc-poursuit-sa-transformation-educative",
-  "https://edu-nc.gouv.cd/actualites/mbanza-ngungu-des-experts-de-l-edu-nc-en-atelier-residentiel-afin-de-doter-le-ministere-d-une-politique-de-communication-et-de-plusieurs-outils-strategiques",
-  "https://edu-nc.gouv.cd/actualites/mathematiques-au-feminin-le-vice-ministre-theodore-kazadi-remet-50-bourses-d-etudes-aux-laureates-de-la-3-edition",
-  "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-le-sg-juvenal-sanga-lance-le-processus-de-mise-en-uvre-de-la-demarche-qualite-iso-9001",
-  "https://edu-nc.gouv.cd/actualites/peqip-deploiement-des-formateurs-nationaux-pour-la-formation-de-31-650-acteurs-educatifs-en-prelude-a-la-distribution-des-manuels-scolaires",
-  "https://edu-nc.gouv.cd/actualites/projet-efficace-a-mbanza-ngungu-les-experts-en-atelier-de-validation-de-10-modules-digitalises-de-formation-a-distance-des-enseignants-et-directeurs-des-ecoles",
-  "https://edu-nc.gouv.cd/actualites/paaf-lancement-du-concours-de-recrutement-de-2500-enseignantes-du-secondaire",
-  "https://edu-nc.gouv.cd/actualites/alimentation-scolaire-juvenal-sanga-lance-la-formation-des-formateurs-multisectoriels-pour-l-operationnalisation-de-la-phase-pilote-de-78-cantines-scolaires-pilotes",
-  "https://edu-nc.gouv.cd/actualites/kongo-central-le-secretaire-general-a-l-edu-nc-lance-le-dernier-chantier-ecole-du-projet-preace-a-kimpese",
-  "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-une-centaine-d-agents-et-de-cadres-du-ministere-de-l-education-nationale-formes-en-micro-informatique",
-  "https://edu-nc.gouv.cd/actualites/bas-uele-lancement-des-activites-parascolaires-pour-l-annee-scolaire-2026-2027",
-  "https://edu-nc.gouv.cd/actualites/kasai-oriental-les-autorites-provinciales-et-leaders-communautaires-mobilises-autour-des-activites-du-paaf-en-faveur-de-la-scolarisation-des-filles",
   "https://edu-nc.gouv.cd/actualites/kongo-central-1-le-directeur-provincial-de-la-dinacope-interpelle-les-banques-sur-les-retenues-salariales-des-enseignants",
-  "https://edu-nc.gouv.cd/actualites/cantines-scolaires-l-edu-nc-se-dote-d-un-noyau-de-formateurs-multisectoriels-pour-accelerer-la-mise-en-uvre-de-la-reforme",
+  "https://edu-nc.gouv.cd/actualites/agora-conference-2026-raissa-malu-mise-sur-le-lien-entre-education-electricite-et-transformation-numerique",
+  "https://edu-nc.gouv.cd/actualites/peqip-deploiement-des-formateurs-nationaux-pour-la-formation-de-31-650-acteurs-educatifs-en-prelude-a-la-distribution-des-manuels-scolaires",
+  "https://edu-nc.gouv.cd/actualites/epreuves-certificatives-2026-2027-kinshasa-mont-amba-prone-un-controle-rigoureux-et-equitable-des-dossiers-des-candidats-finalistes",
+  "https://edu-nc.gouv.cd/actualites/sankuru-2-le-directeur-provincial-sensibilise-les-eleves-au-role-des-clubs-de-veille-citoyenne",
+  "https://edu-nc.gouv.cd/actualites/paaf-lancement-du-concours-de-recrutement-de-2500-enseignantes-du-secondaire",
+  "https://edu-nc.gouv.cd/actualites/mbanza-ngungu-des-experts-de-l-edu-nc-en-atelier-residentiel-afin-de-doter-le-ministere-d-une-politique-de-communication-et-de-plusieurs-outils-strategiques",
+  "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-le-sg-juvenal-sanga-lance-le-processus-de-mise-en-uvre-de-la-demarche-qualite-iso-9001",
+  "https://edu-nc.gouv.cd/actualites/lycee-mgr-shaumba-felix-tshisekedi-concretise-son-engagement-avec-deux-bus-et-une-centaine-d-ordinateurs",
+  "https://edu-nc.gouv.cd/actualites/ituri-1-des-etablissements-scolaires-dotes-des-dispositifs-de-lavage-des-mains-pour-lutter-contre-ebola",
+  "https://edu-nc.gouv.cd/actualites/rapport-semestriel-de-redevabilite-janvier-juin-2026",
+  "https://edu-nc.gouv.cd/actualites/gouvernance-des-enseignants-competences-numeriques-et-formation-initiale-au-prescolaire-au-c-ur-des-echanges-entre-le-secretaire-general-juvenal-sanga-kaubo-et-une-delegation-de-rtia",
+  "https://edu-nc.gouv.cd/actualites/rapport-semestriel-de-redevabilite-janvier-juin-2026-le-reajustement-de-la-prime-de-gratuite-pour-plusieurs-milliers-d-enseignants-parmi-les-realisations-semestrielles",
+  "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-une-centaine-d-agents-et-de-cadres-du-ministere-de-l-education-nationale-formes-en-micro-informatique",
+  "https://edu-nc.gouv.cd/actualites/sankuru-2-la-dinacope-renforce-les-capacites-de-ses-equipes-sur-le-controle-physique-digitalise",
+  "https://edu-nc.gouv.cd/actualites/concours-international-du-conte-de-noel-deux-eleves-du-lycee-liziba-de-kinshasa-font-rayonner-la-rdc",
+  "https://edu-nc.gouv.cd/actualites/kongo-central-1-le-diprocope-presente-le-numerique-comme-un-levier-de-la-maitrise-des-effectifs-et-de-la-securisation-de-la-paie-des-enseignants",
+  "https://edu-nc.gouv.cd/actualites/rdc-le-minedu-nc-mobilise-ses-cadres-autour-de-l-appropriation-institutionnelle-de-l-application-educ-app",
+  "https://edu-nc.gouv.cd/actualites/perse-les-eleves-et-enseignants-de-l-ecole-primaire-st-georges-a-kintambo-sensibilises-aux-violences-basees-sur-le-genre",
+  "https://edu-nc.gouv.cd/actualites/etat-de-la-nation-la-gratuite-de-l-enseignement-etendue-aux-7e-et-8e-annees-des-la-rentree-scolaire-2027-annonce-du-president-de-la-republique",
+  "https://edu-nc.gouv.cd/actualites/mathematiques-au-feminin-le-vice-ministre-theodore-kazadi-remet-50-bourses-d-etudes-aux-laureates-de-la-3-edition",
+  "https://edu-nc.gouv.cd/actualites/journee-mondiale-de-l-alimentation-la-rdc-entend-etendre-le-programme-de-cantines-scolaires-sur-l-ensemble-du-territoire-d-ici-2029",
+  "https://edu-nc.gouv.cd/actualites/kongo-central-le-secretaire-general-a-l-edu-nc-lance-le-dernier-chantier-ecole-du-projet-preace-a-kimpese",
+  "https://edu-nc.gouv.cd/actualites/rdc-le-peqip-deploie-le-mecanisme-de-gestion-des-plaintes-au-kasai",
+  "https://edu-nc.gouv.cd/actualites/bourses-paaf-des-filles-au-kasai-le-vice-ministre-theodore-kazadi-a-tshikapa-pour-evaluer-l-etat-d-avancement-du-dispositif-mis-en-uvre-par-le-projet",
+  "https://edu-nc.gouv.cd/actualites/prescolaire-validation-technique-du-referentiel-des-competences-des-enseignants",
+  "https://edu-nc.gouv.cd/actualites/ecw-2026-raissa-malu-defend-une-approche-integree-pour-garantir-la-continuite-de-l-education-en-situation-de-crise",
+  "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-le-sg-juvenal-sanga-kaubo-lance-la-revision-des-descriptifs-de-postes-des-bureaux-gestionnaires",
+  "https://edu-nc.gouv.cd/actualites/gouvernement-scolaire-elue-premiere-ministre-a-lestonac-mobokoli-clarissa-siazo-est-l-illustration-parfaite-du-leadership-feminin-a-l-ecole",
+  "https://edu-nc.gouv.cd/actualites/kalemie-le-secretaire-general-juvenal-sanga-kaubo-a-officiellement-lance-la-distribution-des-fournitures-et-kits-scolaires-aux-eleves-du-tanganyika",
+  "https://edu-nc.gouv.cd/actualites/partenariat-le-ministere-de-l-education-nationale-et-l-afd-accelerent-leurs-projets-educatifs-en-vue-d-obtenir-les-resultats-escomptes",
+  "https://edu-nc.gouv.cd/actualites/paaf-debut-de-la-campagne-de-recrutement-de-2-500-enseignantes-du-secondaire-fondee-sur-le-merite-et-la-promotion-de-la-representation-feminine",
+  "https://edu-nc.gouv.cd/actualites/ecocitoyennete-kinshasa-mont-amba-lance-une-vaste-campagne-d-assainissement-pour-la-salubrite-dans-les-etablissements-scolaires",
+  "https://edu-nc.gouv.cd/actualites/rentree-scolaire-a-kintambo-la-sous-division-rappelle-aux-chefs-d-etablissements-leurs-responsabilites",
   "https://edu-nc.gouv.cd/actualites/peqip-mbuji-mayi-accueille-la-premiere-session-de-formation-des-experts-socio-environnementalistes-sur-l-approche-gems",
+  "https://edu-nc.gouv.cd/actualites/rdc-20-760-eleves-evalues-dans-le-cadre-de-la-deuxieme-evaluation-nationale-des-acquis-scolaires",
+  "https://edu-nc.gouv.cd/actualites/rdc-a-mbanza-ngungu-les-experts-et-acteurs-du-livre-scolaire-reunis-pour-actualiser-la-politique-nationale-des-manuels-scolaires",
+  "https://edu-nc.gouv.cd/actualites/education-en-situation-de-crise-a-geneve-raissa-malu-portera-la-voix-des-enfants-affectes-par-les-conflits",
+  "https://edu-nc.gouv.cd/actualites/tshangu-lancement-de-la-campagne-pilote-de-recrutement-des-enseignantes-du-secondaire",
+  "https://edu-nc.gouv.cd/actualites/haut-katanga-1-lancement-des-clubs-de-veille-citoyenne-a-likasi-1",
+  "https://edu-nc.gouv.cd/actualites/paaf-theodore-kazadi-muayila-appelle-a-une-gestion-transparente-et-rigoureuse-des-fonds-alloues-au-kasai",
+  "https://edu-nc.gouv.cd/actualites/bonne-gouvernance-le-secretaire-general-mobilise-les-chefs-des-services-centraux-sur-la-gestion-axee-sur-les-resultats",
+  "https://edu-nc.gouv.cd/actualites/kisantu-lancement-des-travaux-de-l-elaboration-de-la-strategie-nationale-de-l-enseignement-technique-et-professionnel-2027-2036",
+  "https://edu-nc.gouv.cd/actualites/kasai-oriental-2-les-acteurs-educatifs-de-kabeya-kamuanga-1-appeles-au-strict-respect-des-instructions-officielles-sur-les-frais-scolaires-et-les-evaluations-certificatives",
+  "https://edu-nc.gouv.cd/actualites/semaine-du-climat-le-vice-ministre-theodore-kazadi-renforce-l-engagement-des-eleves-pour-la-protection-de-l-environnement",
+  "https://edu-nc.gouv.cd/actualites/projet-efficace-a-mbanza-ngungu-les-experts-en-atelier-de-validation-de-10-modules-digitalises-de-formation-a-distance-des-enseignants-et-directeurs-des-ecoles",
+  "https://edu-nc.gouv.cd/actualites/kasai-oriental-les-autorites-provinciales-et-leaders-communautaires-mobilises-autour-des-activites-du-paaf-en-faveur-de-la-scolarisation-des-filles",
+  "https://edu-nc.gouv.cd/actualites/bas-uele-lancement-des-activites-parascolaires-pour-l-annee-scolaire-2026-2027",
+  "https://edu-nc.gouv.cd/actualites/vers-une-approche-ecole-sante-pour-un-environnement-scolaire-sain-et-protecteur",
+  "https://edu-nc.gouv.cd/actualites/cantines-scolaires-l-edu-nc-se-dote-d-un-noyau-de-formateurs-multisectoriels-pour-accelerer-la-mise-en-uvre-de-la-reforme",
   "https://edu-nc.gouv.cd/actualites/mise-a-la-retraite-des-enseignants-juvenal-sanga-kaubo-fixe-des-orientations-pour-accelerer-le-processus",
-  "https://edu-nc.gouv.cd/actualites/bourses-paaf-le-sg-juvenal-sanga-insiste-sur-l-importance-de-la-maitrise-des-donnees-et-de-la-tracabilite-des-ressources-engagees"
+  "https://edu-nc.gouv.cd/actualites/kasai-central-et-kasai-oriental-le-gouvernement-renforce-la-mise-en-uvre-des-cantines-scolaires-pilotes",
+  "https://edu-nc.gouv.cd/actualites/bourses-paaf-le-sg-juvenal-sanga-insiste-sur-l-importance-de-la-maitrise-des-donnees-et-de-la-tracabilite-des-ressources-engagees",
+  "https://edu-nc.gouv.cd/actualites/budget-2027-devant-le-senat-raissa-malu-sollicite-plus-de-5-118-milliards-de-francs-congolais-pour-l-education-nationale",
+  "https://edu-nc.gouv.cd/actualites/onu-de-l-acces-a-l-ecole-a-la-qualite-des-apprentissages-la-rdc-poursuit-sa-transformation-educative",
+  "https://edu-nc.gouv.cd/actualites/kasai-les-autorites-et-les-leaders-communautaires-mobilises-pour-la-reussite-du-projet-paaf",
+  "https://edu-nc.gouv.cd/actualites/mbanza-ngungu-le-perse-evalue-l-application-de-trois-reformes-majeures-dans-les-ecoles",
+  "https://edu-nc.gouv.cd/actualites/kwilu-2-elections-et-installation-des-comites-des-clubs-de-veille-citoyenne-dans-des-etablissements-scolaires",
+  "https://edu-nc.gouv.cd/actualites/projet-de-loi-des-finances-le-gouvernement-prevoit-d-etendre-la-gratuite-de-l-enseignement-aux-7e-et-8e-annees-des-2027-2028",
+  "https://edu-nc.gouv.cd/actualites/kasai-central-le-paaf-sensibilise-les-autorites-politico-administratives-et-les-leaders-communautaires-a-l-education-et-l-autonomisation-des-filles",
+  "https://edu-nc.gouv.cd/actualites/kasai-central-une-mission-du-peqip-inspecte-les-travaux-de-construction-de-six-infrastructures-scolaires-et-wash-a-kananga",
+  "https://edu-nc.gouv.cd/actualites/peqip-les-experts-evaluent-l-etat-d-avancement-des-chantiers-scolaires-et-d-ouvrages-wash-au-kasai-oriental",
+  "https://edu-nc.gouv.cd/actualites/rdc-raissa-malu-lance-la-reflexion-strategique-sur-la-mise-en-place-des-instituts-de-formation-aux-metiers-de-l-enseignement",
+  "https://edu-nc.gouv.cd/actualites/kisantu-le-minedu-nc-lance-un-atelier-strategique-d-elaboration-de-modules-de-formation-sur-l-utilisation-efficace-des-manuels-scolaires-du-domaine-d-apprentissage-des-sciences",
+  "https://edu-nc.gouv.cd/actualites/kinshasa-mont-amba-onze-ecoles-s-engagent-dans-les-clubs-de-veille-citoyenne",
+  "https://edu-nc.gouv.cd/actualites/genre-et-education-la-devc-renforce-les-capacites-des-acteurs-educatifs-sur-la-planification-et-la-gestion-des-programmes-de-scolarisation-des-filles",
+  "https://edu-nc.gouv.cd/actualites/alimentation-scolaire-juvenal-sanga-lance-la-formation-des-formateurs-multisectoriels-pour-l-operationnalisation-de-la-phase-pilote-de-78-cantines-scolaires-pilotes"
  ],
- "last_run": "2026-12-18T17:07:48.908261+00:00",
+ "last_run": "2026-12-18T21:27:42.605278+00:00",
  "articles": {
   "https://edu-nc.gouv.cd/actualites/onu-de-l-acces-a-l-ecole-a-la-qualite-des-apprentissages-la-rdc-poursuit-sa-transformation-educative": {
    "title": "MINEDU-NC - ONU : de l’accès à l’école à la qualité des apprentissages, la RDC poursuit sa transformation éducative",
@@ -4639,7 +4639,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/kisantu-lancement-des-travaux-de-l-elaboration-de-la-strategie-nationale-de-l-enseignement-technique-et-professionnel-2027-2036",
    "lastmod": "2026-10-21T00:00:00+00:00",
    "analyzed_at": "2026-10-21T18:19:13.811627+00:00",
-   "last_checked": "2026-12-18T17:05:52.528538+00:00",
+   "last_checked": "2026-12-18T21:25:46.529492+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -4951,7 +4951,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/bonne-gouvernance-le-secretaire-general-mobilise-les-chefs-des-services-centraux-sur-la-gestion-axee-sur-les-resultats",
    "lastmod": "2026-10-21T00:00:00+00:00",
    "analyzed_at": "2026-10-21T18:19:25.612006+00:00",
-   "last_checked": "2026-12-18T17:05:53.701886+00:00",
+   "last_checked": "2026-12-18T21:25:47.965224+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -5250,7 +5250,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/kasai-les-autorites-et-les-leaders-communautaires-mobilises-pour-la-reussite-du-projet-paaf",
    "lastmod": "2026-10-23T00:00:00+00:00",
    "analyzed_at": "2026-10-23T18:17:17.881291+00:00",
-   "last_checked": "2026-12-18T17:05:54.963953+00:00",
+   "last_checked": "2026-12-18T21:25:49.979178+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -5698,7 +5698,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/peqip-deploiement-des-formateurs-nationaux-pour-la-formation-de-31-650-acteurs-educatifs-en-prelude-a-la-distribution-des-manuels-scolaires",
    "lastmod": "2026-10-26T00:00:00+00:00",
    "analyzed_at": "2026-10-26T22:05:29.343291+00:00",
-   "last_checked": "2026-12-18T17:05:55.851777+00:00",
+   "last_checked": "2026-12-18T21:25:51.329327+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -5924,7 +5924,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-le-sg-juvenal-sanga-kaubo-lance-la-revision-des-descriptifs-de-postes-des-bureaux-gestionnaires",
    "lastmod": "2026-10-27T00:00:00+00:00",
    "analyzed_at": "2026-10-27T11:16:08.885914+00:00",
-   "last_checked": "2026-12-18T17:05:56.781812+00:00",
+   "last_checked": "2026-12-18T21:25:53.078512+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -6212,7 +6212,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/partenariat-le-ministere-de-l-education-nationale-et-l-afd-accelerent-leurs-projets-educatifs-en-vue-d-obtenir-les-resultats-escomptes",
    "lastmod": "2026-10-28T00:00:00+00:00",
    "analyzed_at": "2026-10-28T17:38:13.116011+00:00",
-   "last_checked": "2026-12-18T17:05:58.074928+00:00",
+   "last_checked": "2026-12-18T21:25:54.861796+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -6484,7 +6484,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/mathematiques-au-feminin-le-vice-ministre-theodore-kazadi-remet-50-bourses-d-etudes-aux-laureates-de-la-3-edition",
    "lastmod": "2026-10-28T00:00:00+00:00",
    "analyzed_at": "2026-10-28T17:38:23.767503+00:00",
-   "last_checked": "2026-12-18T17:05:59.385366+00:00",
+   "last_checked": "2026-12-18T21:25:56.721200+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -6756,7 +6756,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/agora-conference-2026-raissa-malu-mise-sur-le-lien-entre-education-electricite-et-transformation-numerique",
    "lastmod": "2026-10-28T00:00:00+00:00",
    "analyzed_at": "2026-10-28T17:38:34.433748+00:00",
-   "last_checked": "2026-12-18T17:06:00.316668+00:00",
+   "last_checked": "2026-12-18T21:25:58.064481+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -7100,7 +7100,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/ituri-1-des-etablissements-scolaires-dotes-des-dispositifs-de-lavage-des-mains-pour-lutter-contre-ebola",
    "lastmod": "2026-10-29T00:00:00+00:00",
    "analyzed_at": "2026-10-29T17:59:41.944868+00:00",
-   "last_checked": "2026-12-18T17:06:01.471013+00:00",
+   "last_checked": "2026-12-18T21:25:59.315310+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -7397,7 +7397,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/projet-de-loi-des-finances-le-gouvernement-prevoit-d-etendre-la-gratuite-de-l-enseignement-aux-7e-et-8e-annees-des-2027-2028",
    "lastmod": "2026-10-30T00:00:00+00:00",
    "analyzed_at": "2026-10-30T11:52:08.337421+00:00",
-   "last_checked": "2026-12-18T17:06:02.358439+00:00",
+   "last_checked": "2026-12-18T21:26:01.221779+00:00",
    "spelling_errors": [
     {
      "type": "Erreur linguistique",
@@ -7863,7 +7863,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:03.246468+00:00",
+   "last_checked": "2026-12-18T21:26:02.576789+00:00",
    "content_hash": "73b4a03a616464cd"
   },
   "https://edu-nc.gouv.cd/actualites/education-en-situation-de-crise-a-geneve-raissa-malu-portera-la-voix-des-enfants-affectes-par-les-conflits": {
@@ -8149,7 +8149,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:04.141870+00:00",
+   "last_checked": "2026-12-18T21:26:04.539522+00:00",
    "content_hash": "3bdaaf224ba0573c"
   },
   "https://edu-nc.gouv.cd/actualites/mise-a-la-retraite-des-enseignants-juvenal-sanga-kaubo-fixe-des-orientations-pour-accelerer-le-processus": {
@@ -8441,7 +8441,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:05.043222+00:00",
+   "last_checked": "2026-12-18T21:26:06.640279+00:00",
    "content_hash": "d6bcca6e752307e3",
    "snapshot": [
     "Mise à la retraite des enseignants : Juvénal Sanga Kaubo fixe des orientations pour accélérer le processus",
@@ -8754,7 +8754,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:06.104261+00:00",
+   "last_checked": "2026-12-18T21:26:08.030749+00:00",
    "content_hash": "417a4779b6e8be3a",
    "snapshot": [
     "Semaine du climat : le Vice-ministre Théodore Kazadi renforce l’engagement des élèves pour la protection de l’environnement",
@@ -9177,7 +9177,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:07.831936+00:00",
+   "last_checked": "2026-12-18T21:26:09.820671+00:00",
    "content_hash": "73923b5fa290259e",
    "snapshot": [
     "ECW 2026 : Raïssa Malu défend une approche intégrée pour garantir la continuité de l’éducation en situation de crise",
@@ -9443,7 +9443,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:09.315670+00:00",
+   "last_checked": "2026-12-18T21:26:11.588307+00:00",
    "content_hash": "b93185b0d7b55215",
    "snapshot": [
     "Modernisation de l’administration : le SG Juvénal Sanga lance le processus de mise en œuvre de la démarche qualité ISO 9001",
@@ -9746,7 +9746,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:10.574466+00:00",
+   "last_checked": "2026-12-18T21:26:12.847207+00:00",
    "content_hash": "faf4d3d7564202e2",
    "snapshot": [
     "Épreuves certificatives 2026-2027 : Kinshasa-Mont-Amba prône un contrôle rigoureux et équitable des dossiers des candidats finalistes",
@@ -10012,7 +10012,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:11.498019+00:00",
+   "last_checked": "2026-12-18T21:26:14.741109+00:00",
    "content_hash": "23dee2104522fccb",
    "snapshot": [
     "Bourses PAAF : Le SG Juvénal Sanga insiste sur l’importance de la maîtrise des données et de la traçabilité des ressources engagées",
@@ -10430,7 +10430,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:12.402818+00:00",
+   "last_checked": "2026-12-18T21:26:16.013074+00:00",
    "content_hash": "4853d358b09d18f8",
    "snapshot": [
     "Gouvernance des enseignants, compétences numériques et formation initiale au préscolaire au cœur des échanges entre le secrétaire général Juvénal Sanga Kaubo et une délégation de RTIA",
@@ -10859,7 +10859,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:13.914305+00:00",
+   "last_checked": "2026-12-18T21:26:17.859936+00:00",
    "content_hash": "97edea22cbe6bb04",
    "snapshot": [
     "Écocitoyenneté : Kinshasa Mont-Amba lance une vaste campagne d’assainissement pour la salubrité dans les établissements scolaires",
@@ -11290,7 +11290,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:14.855174+00:00",
+   "last_checked": "2026-12-18T21:26:19.253450+00:00",
    "content_hash": "81e8c89ad4b6c6c5",
    "snapshot": [
     "Genre et éducation : la DEVC renforce les capacités des acteurs éducatifs sur la planification et la gestion des programmes de scolarisation des filles",
@@ -11646,7 +11646,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:15.727426+00:00",
+   "last_checked": "2026-12-18T21:26:21.180100+00:00",
    "content_hash": "09f798f0cd6374a5",
    "snapshot": [
     "RDC : 20.760 élèves évalués dans le cadre de la deuxième évaluation nationale des acquis scolaires",
@@ -11912,7 +11912,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:16.625718+00:00",
+   "last_checked": "2026-12-18T21:26:22.213950+00:00",
    "content_hash": "70b8255c5fae3f4f",
    "snapshot": [
     "Enseignement technique et professionnel : cinq documents normatifs validés pour améliorer l’organisation et la qualité de l’éducation",
@@ -12263,7 +12263,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:17.586983+00:00",
+   "last_checked": "2026-12-18T21:26:24.008244+00:00",
    "content_hash": "e51bb5b474b6fea5",
    "snapshot": [
     "Mbanza Ngungu : des experts de l’Edu-NC en atelier résidentiel afin de doter le ministère d’une politique de communication et de plusieurs outils stratégiques",
@@ -12555,7 +12555,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:18.484749+00:00",
+   "last_checked": "2026-12-18T21:26:25.237254+00:00",
    "content_hash": "1f2196337732c64d",
    "snapshot": [
     "Sankuru 2: le directeur provincial sensibilise les élèves au rôle des Clubs de veille citoyenne",
@@ -12805,7 +12805,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:19.406918+00:00",
+   "last_checked": "2026-12-18T21:26:26.952586+00:00",
    "content_hash": "58a3a70a1303a29c",
    "snapshot": [
     "Alimentation scolaire : Juvénal Sanga lance la formation des formateurs multisectoriels pour l’opérationnalisation de la phase pilote de 78 cantines scolaires",
@@ -13172,7 +13172,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:20.503287+00:00",
+   "last_checked": "2026-12-18T21:26:28.249522+00:00",
    "content_hash": "9e498defc07f58ba",
    "snapshot": [
     "Kisantu : le MINEDU-NC lance un atelier stratégique d’élaboration de modules de formation sur l’utilisation efficace des manuels scolaires du Domaine d’Apprentissage des Sciences",
@@ -13615,7 +13615,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:21.438499+00:00",
+   "last_checked": "2026-12-18T21:26:30.003627+00:00",
    "content_hash": "cb472a2b856940cc",
    "snapshot": [
     "Kinshasa Mont-Amba : onze écoles s’engagent dans les Clubs de veille citoyenne",
@@ -13871,7 +13871,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:22.310260+00:00",
+   "last_checked": "2026-12-18T21:26:31.783046+00:00",
    "content_hash": "bc3923d3bbceeebf",
    "snapshot": [
     "Budget 2027 : devant le Sénat, Raïssa Malu sollicite plus de 5 118 milliards de francs congolais pour l'Éducation nationale",
@@ -14302,7 +14302,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:23.243736+00:00",
+   "last_checked": "2026-12-18T21:26:32.815562+00:00",
    "content_hash": "8b7c11bfb01b59c9",
    "snapshot": [
     "Cantines scolaires : l’Edu-NC se dote d’un noyau de formateurs multisectoriels pour accélérer la mise en œuvre de la réforme",
@@ -14647,7 +14647,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:24.585664+00:00",
+   "last_checked": "2026-12-18T21:26:34.584616+00:00",
    "content_hash": "a7b2b476e63b6255",
    "snapshot": [
     "Kongo Central 1 : Le directeur provincial de la DINACOPE interpelle les banques sur les retenues salariales des enseignants",
@@ -14983,7 +14983,7 @@
     "auteur"
    ],
    "error": null,
-   "last_checked": "2026-12-18T17:06:25.488480+00:00",
+   "last_checked": "2026-12-18T21:26:36.551064+00:00",
    "content_hash": "5a4eb8822d8958e9",
    "snapshot": [
     "Kongo Central : le Secrétaire général à l'EDU-NC lance le dernier chantier-école du projet PREACE à Kimpese",
@@ -15011,7 +15011,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/kasai-oriental-2-les-acteurs-educatifs-de-kabeya-kamuanga-1-appeles-au-strict-respect-des-instructions-officielles-sur-les-frais-scolaires-et-les-evaluations-certificatives",
    "lastmod": "2026-11-28T00:00:00+00:00",
    "analyzed_at": "2026-11-28T14:44:54.454500+00:00",
-   "last_checked": "2026-12-18T17:06:26.427241+00:00",
+   "last_checked": "2026-12-18T21:26:38.389644+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -15465,7 +15465,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/projet-efficace-a-mbanza-ngungu-les-experts-en-atelier-de-validation-de-10-modules-digitalises-de-formation-a-distance-des-enseignants-et-directeurs-des-ecoles",
    "lastmod": "2026-12-02T00:00:00+00:00",
    "analyzed_at": "2026-12-02T09:46:02.475597+00:00",
-   "last_checked": "2026-12-18T17:06:27.366663+00:00",
+   "last_checked": "2026-12-18T21:26:39.746566+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -15833,7 +15833,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/kasai-oriental-les-autorites-provinciales-et-leaders-communautaires-mobilises-autour-des-activites-du-paaf-en-faveur-de-la-scolarisation-des-filles",
    "lastmod": "2026-12-01T00:00:00+00:00",
    "analyzed_at": "2026-12-02T09:46:15.545935+00:00",
-   "last_checked": "2026-12-18T17:06:28.298432+00:00",
+   "last_checked": "2026-12-18T21:26:41.606759+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -16293,7 +16293,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/peqip-mbuji-mayi-accueille-la-premiere-session-de-formation-des-experts-socio-environnementalistes-sur-l-approche-gems",
    "lastmod": "2026-12-03T00:00:00+00:00",
    "analyzed_at": "2026-12-03T14:07:58.901165+00:00",
-   "last_checked": "2026-12-18T17:06:29.450007+00:00",
+   "last_checked": "2026-12-18T21:26:42.832268+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -16692,7 +16692,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/mbanza-ngungu-le-perse-evalue-l-application-de-trois-reformes-majeures-dans-les-ecoles",
    "lastmod": "2026-12-02T00:00:00+00:00",
    "analyzed_at": "2026-12-03T14:08:10.741708+00:00",
-   "last_checked": "2026-12-18T17:06:30.626123+00:00",
+   "last_checked": "2026-12-18T21:26:44.048837+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -17076,7 +17076,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/kasai-central-une-mission-du-peqip-inspecte-les-travaux-de-construction-de-six-infrastructures-scolaires-et-wash-a-kananga",
    "lastmod": "2026-12-04T00:00:00+00:00",
    "analyzed_at": "2026-12-04T09:23:54.393752+00:00",
-   "last_checked": "2026-12-18T17:06:32.182674+00:00",
+   "last_checked": "2026-12-18T21:26:45.745503+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -17425,7 +17425,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/modernisation-de-l-administration-une-centaine-d-agents-et-de-cadres-du-ministere-de-l-education-nationale-formes-en-micro-informatique",
    "lastmod": "2026-12-04T00:00:00+00:00",
    "analyzed_at": "2026-12-04T09:24:05.241753+00:00",
-   "last_checked": "2026-12-18T17:06:33.171547+00:00",
+   "last_checked": "2026-12-18T21:26:47.520826+00:00",
    "spelling_errors": [
     {
      "type": "Erreur linguistique",
@@ -17712,7 +17712,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/bourses-paaf-des-filles-au-kasai-le-vice-ministre-theodore-kazadi-a-tshikapa-pour-evaluer-l-etat-d-avancement-du-dispositif-mis-en-uvre-par-le-projet",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "analyzed_at": "2026-12-10T12:02:10.919272+00:00",
-   "last_checked": "2026-12-18T17:06:34.736651+00:00",
+   "last_checked": "2026-12-18T21:26:49.349824+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -18171,7 +18171,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/concours-international-du-conte-de-noel-deux-eleves-du-lycee-liziba-de-kinshasa-font-rayonner-la-rdc",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "analyzed_at": "2026-12-11T08:44:18.887566+00:00",
-   "last_checked": "2026-12-18T17:06:35.917566+00:00",
+   "last_checked": "2026-12-18T21:26:51.154783+00:00",
    "spelling_errors": [
     {
      "type": "Majuscule/minuscule",
@@ -18575,7 +18575,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/paaf-theodore-kazadi-muayila-appelle-a-une-gestion-transparente-et-rigoureuse-des-fonds-alloues-au-kasai",
    "lastmod": "2026-12-11T00:00:00+00:00",
    "analyzed_at": "2026-12-12T04:46:48.683827+00:00",
-   "last_checked": "2026-12-18T17:06:37.025448+00:00",
+   "last_checked": "2026-12-18T21:26:52.894937+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -19022,7 +19022,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/vers-une-approche-ecole-sante-pour-un-environnement-scolaire-sain-et-protecteur",
    "lastmod": "2026-12-13T00:00:00+00:00",
    "analyzed_at": "2026-12-14T02:55:09.866926+00:00",
-   "last_checked": "2026-12-18T17:06:37.924476+00:00",
+   "last_checked": "2026-12-18T21:26:54.780099+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -19387,7 +19387,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/etat-de-la-nation-la-gratuite-de-l-enseignement-etendue-aux-7e-et-8e-annees-des-la-rentree-scolaire-2027-annonce-du-president-de-la-republique",
    "lastmod": "2026-12-15T00:00:00+00:00",
    "analyzed_at": "2026-12-15T17:38:03.743605+00:00",
-   "last_checked": "2026-12-18T17:06:39.498491+00:00",
+   "last_checked": "2026-12-18T21:26:56.162014+00:00",
    "spelling_errors": [
     {
      "type": "Erreur linguistique",
@@ -19694,7 +19694,7 @@
    "url": "https://edu-nc.gouv.cd/actualites/bas-uele-lancement-des-activites-parascolaires-pour-l-annee-scolaire-2026-2027",
    "lastmod": "2026-12-17T00:00:00+00:00",
    "analyzed_at": "2026-12-17T12:04:48.587875+00:00",
-   "last_checked": "2026-12-18T17:06:41.080405+00:00",
+   "last_checked": "2026-12-18T21:26:57.533574+00:00",
    "spelling_errors": [
     {
      "type": "Faute d'orthographe",
@@ -20255,6 +20255,11 @@
    "ts": "2026-12-18T17:05:44.841975+00:00",
    "status": "ok",
    "seconds": 0.88
+  },
+  {
+   "ts": "2026-12-18T21:25:36.775682+00:00",
+   "status": "ok",
+   "seconds": 1.34
   }
  ],
  "site_status": {
@@ -20269,7 +20274,7 @@
    "status": "ok",
    "label": "GUIDE DES MATHEMATIQUES 7ème ANNEE (1ère Secondaire)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265392+00:00"
+   "last_seen": "2026-12-18T21:27:16.579038+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/PE7-MATH.pdf": {
    "ok": true,
@@ -20277,7 +20282,7 @@
    "status": "ok",
    "label": "PROGRAMME DES MATHEMATIQUES 7ème EDUCATION DE BASE (1ère Secondaire)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265412+00:00"
+   "last_seen": "2026-12-18T21:27:16.579052+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/GUIDE-PE8-MATHs-116062019_DIPROMAD_MEPSP.pdf": {
    "ok": true,
@@ -20285,7 +20290,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 8ème Année (2ème Secondaire",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265414+00:00"
+   "last_seen": "2026-12-18T21:27:16.579056+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/PE8-MATH-16062019_DIPROMAD_MEPSP.pdf": {
    "ok": true,
@@ -20293,7 +20298,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 8ème Année (2ème Secondaire)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265416+00:00"
+   "last_seen": "2026-12-18T21:27:16.579058+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_-PE3_MATH.pdf": {
    "ok": true,
@@ -20301,7 +20306,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 1ère Année des Humanités Sc",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265417+00:00"
+   "last_seen": "2026-12-18T21:27:16.579060+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_3e-Sec_1-HS_MATH.pdf": {
    "ok": true,
@@ -20309,7 +20314,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 1ère Année des Humanités Scientifiques (3ème ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265419+00:00"
+   "last_seen": "2026-12-18T21:27:16.579062+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE4_MATH.pdf": {
    "ok": true,
@@ -20317,7 +20322,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 2ème Année des Humanités Sc",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265420+00:00"
+   "last_seen": "2026-12-18T21:27:16.579064+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_4e-Sec_2-HS_MATH.pdf": {
    "ok": true,
@@ -20325,7 +20330,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 2ème Année des Humanités Scientifiques (4ème ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265421+00:00"
+   "last_seen": "2026-12-18T21:27:16.579066+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE5_MATH.pdf": {
    "ok": true,
@@ -20333,7 +20338,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 3ème Année des Humanités Sc",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265422+00:00"
+   "last_seen": "2026-12-18T21:27:16.579068+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_5e-Sec_3-HS_MATH.pdf": {
    "ok": true,
@@ -20341,7 +20346,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 3ème Année des Humanités Scientifiques (5ème ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265423+00:00"
+   "last_seen": "2026-12-18T21:27:16.579070+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE6_MATH.pdf": {
    "ok": true,
@@ -20349,7 +20354,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 4ème Année des Humanités Sc",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265424+00:00"
+   "last_seen": "2026-12-18T21:27:16.579072+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_6e-Sec_4-HS_MATH.pdf": {
    "ok": true,
@@ -20357,7 +20362,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Mathématiques 4ème Année des Humanités Scientifiques (6ème ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265425+00:00"
+   "last_seen": "2026-12-18T21:27:16.579074+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/GUIDE-PE7-SVT.pdf": {
    "ok": true,
@@ -20365,7 +20370,7 @@
    "status": "ok",
    "label": "GUIDE DES SCIENCES DE LA VIE ET DE LA TERRE 7ème Année (1ère Secondaire)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265426+00:00"
+   "last_seen": "2026-12-18T21:27:16.579076+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/PE7-SVT.pdf": {
    "ok": true,
@@ -20373,7 +20378,7 @@
    "status": "ok",
    "label": "PROGRAMME DES SCIENCES DE LA VIE ET DE LA TERRE 7ème Année (1ère Secondaire)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265427+00:00"
+   "last_seen": "2026-12-18T21:27:16.579078+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/GUIDE-PE8-SVT-16062019_DIPROMAD_MEPSP.pdf": {
    "ok": true,
@@ -20381,7 +20386,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 8ème An",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265428+00:00"
+   "last_seen": "2026-12-18T21:27:16.579080+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/PE8-SVT-16062019_DIPROMAD_MEPSP.pdf": {
    "ok": true,
@@ -20389,7 +20394,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 8ème Année (2ème Secondai",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265429+00:00"
+   "last_seen": "2026-12-18T21:27:16.579082+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE3_SVT.pdf": {
    "ok": true,
@@ -20397,7 +20402,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 1ère An",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265430+00:00"
+   "last_seen": "2026-12-18T21:27:16.579084+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_3e-Sec_1-HS_SVT.pdf": {
    "ok": true,
@@ -20405,7 +20410,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 1ère Année des Humanités ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265431+00:00"
+   "last_seen": "2026-12-18T21:27:16.579085+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE4_SVT.pdf": {
    "ok": true,
@@ -20413,7 +20418,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 2ème An",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265432+00:00"
+   "last_seen": "2026-12-18T21:27:16.579087+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_4e-Sec_2-HS_SVT.pdf": {
    "ok": true,
@@ -20421,7 +20426,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 2ème Année des Humanités ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265433+00:00"
+   "last_seen": "2026-12-18T21:27:16.579089+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE5_SVT.pdf": {
    "ok": true,
@@ -20429,7 +20434,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 3ème An",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265434+00:00"
+   "last_seen": "2026-12-18T21:27:16.579091+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_5e-Sec_3-HS_SVT.pdf": {
    "ok": true,
@@ -20437,7 +20442,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 3ème Année des Humanités ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265435+00:00"
+   "last_seen": "2026-12-18T21:27:16.579092+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE6_SVT.pdf": {
    "ok": true,
@@ -20445,7 +20450,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 4ème An",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265436+00:00"
+   "last_seen": "2026-12-18T21:27:16.579094+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_6e-Sec_4-HS_SVT.pdf": {
    "ok": true,
@@ -20453,7 +20458,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences de la Vie et de la Terre 4ème Année des Humanités ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265437+00:00"
+   "last_seen": "2026-12-18T21:27:16.579096+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/GUIDE-PE7-SPTTIC.pdf": {
    "ok": true,
@@ -20461,7 +20466,7 @@
    "status": "ok",
    "label": "GUIDE DES SCIENCES PHYSIQUES, TECHNOLOGIE ET TECHNOLOGIE DE L’INFORMATION ET DE LA COMMUNICATION 7ème Année (1ère Second",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265438+00:00"
+   "last_seen": "2026-12-18T21:27:16.579098+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/PE7-SPTTIC.pdf": {
    "ok": true,
@@ -20469,7 +20474,7 @@
    "status": "ok",
    "label": "PROGRAMME DES SCIENCES PHYSIQUES, TECHNOLOGIE ET TECHNOLOGIE DE L’INFORMATION ET DE LA COMMUNICATION 7ème Année (1ère Se",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265439+00:00"
+   "last_seen": "2026-12-18T21:27:16.579099+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/GUIDE-PE8-SPTTIC-16062019_DIPROMAD_MEPSP.pdf": {
    "ok": true,
@@ -20477,7 +20482,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Techn",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265440+00:00"
+   "last_seen": "2026-12-18T21:27:16.579101+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/PE8-SPTTIC-16062019_DIPROMAD_MEPSP.pdf": {
    "ok": true,
@@ -20485,7 +20490,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Technologies de l’Infor",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265441+00:00"
+   "last_seen": "2026-12-18T21:27:16.579103+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE3_SPTIC.pdf": {
    "ok": true,
@@ -20493,7 +20498,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Techn",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265442+00:00"
+   "last_seen": "2026-12-18T21:27:16.579105+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_3e-Sec_1-HS_SPTIC.pdf": {
    "ok": true,
@@ -20501,7 +20506,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Technologies de l’Infor",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265443+00:00"
+   "last_seen": "2026-12-18T21:27:16.579106+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE4_SPTIC.pdf": {
    "ok": true,
@@ -20509,7 +20514,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Techn",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265444+00:00"
+   "last_seen": "2026-12-18T21:27:16.579108+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_4e-Sec_2-HS_SPTIC.pdf": {
    "ok": true,
@@ -20517,7 +20522,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Technologies de l’Infor",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265445+00:00"
+   "last_seen": "2026-12-18T21:27:16.579110+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE5_SPTIC.pdf": {
    "ok": true,
@@ -20525,7 +20530,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Techn",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265446+00:00"
+   "last_seen": "2026-12-18T21:27:16.579112+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_5e-Sec_3-HS_SPTIC.pdf": {
    "ok": true,
@@ -20533,7 +20538,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Technologies de l’Infor",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265447+00:00"
+   "last_seen": "2026-12-18T21:27:16.579114+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_GUIDE_PE6_SPTIC.pdf": {
    "ok": true,
@@ -20541,7 +20546,7 @@
    "status": "ok",
    "label": "GUIDE EN APPUI AU PROGRAMME ÉDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Techn",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265448+00:00"
+   "last_seen": "2026-12-18T21:27:16.579116+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/MEPST_Programmes-Educatifs_6e-Sec_4-HS_SPTIC.pdf": {
    "ok": true,
@@ -20549,7 +20554,7 @@
    "status": "ok",
    "label": "PROGRAMME EDUCATIF DU DOMAINE D’APPRENTISSAGE DES SCIENCES : Sciences Physiques, Technologie, et Technologies de l’Infor",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265450+00:00"
+   "last_seen": "2026-12-18T21:27:16.579117+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Alphabetisation-fonctionnelle.pdf": {
    "ok": true,
@@ -20557,7 +20562,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR CILUBA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265450+00:00"
+   "last_seen": "2026-12-18T21:27:16.579119+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve_Alphabetisation-fonctionnelle-2.pdf": {
    "ok": true,
@@ -20565,7 +20570,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT CILUBA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265451+00:00"
+   "last_seen": "2026-12-18T21:27:16.579121+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Alphabetisation-initiale.pdf": {
    "ok": true,
@@ -20573,7 +20578,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR: ALPHABETISATION INITIALE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265452+00:00"
+   "last_seen": "2026-12-18T21:27:16.579122+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve_Alphabetisation-initiale-1.pdf": {
    "ok": true,
@@ -20581,7 +20586,7 @@
    "status": "ok",
    "label": "MANUEL DE L’ELEVE_ALPHABETISATION INITIALE 1",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265453+00:00"
+   "last_seen": "2026-12-18T21:27:16.579124+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Ciluba-CRS-N1.pdf": {
    "ok": true,
@@ -20589,7 +20594,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT CILUBA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265454+00:00"
+   "last_seen": "2026-12-18T21:27:16.579126+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Kiswahili-CRS-N1.pdf": {
    "ok": true,
@@ -20597,7 +20602,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT KISWAHILI",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265455+00:00"
+   "last_seen": "2026-12-18T21:27:16.579127+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Kiswahili-CRS-N1.pdf": {
    "ok": true,
@@ -20605,7 +20610,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR KISWAHILI",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265456+00:00"
+   "last_seen": "2026-12-18T21:27:16.579129+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Livret-de-lapprenant-_-Kiswahili-CRS-N1.pdf": {
    "ok": true,
@@ -20613,7 +20618,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT KISWAHILI",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265457+00:00"
+   "last_seen": "2026-12-18T21:27:16.579131+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Francais-oral-CRS-N1.pdf": {
    "ok": true,
@@ -20621,7 +20626,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR FRANCAIS",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265458+00:00"
+   "last_seen": "2026-12-18T21:27:16.579132+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Lingala-CRS-N1.pdf": {
    "ok": true,
@@ -20629,7 +20634,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT LINGALA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265459+00:00"
+   "last_seen": "2026-12-18T21:27:16.579134+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Lingala-CRS-N1.pdf": {
    "ok": true,
@@ -20637,7 +20642,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR LINGALA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265460+00:00"
+   "last_seen": "2026-12-18T21:27:16.579136+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Livret-de-lapprenant-_-Lingala-CRS-N1.pdf": {
    "ok": true,
@@ -20645,7 +20650,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT LINGALA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265461+00:00"
+   "last_seen": "2026-12-18T21:27:16.579137+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Ciluba-CRS-N2.pdf": {
    "ok": true,
@@ -20653,7 +20658,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT CILUBA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265462+00:00"
+   "last_seen": "2026-12-18T21:27:16.579139+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Ciluba-CRS-N2.pdf": {
    "ok": true,
@@ -20661,7 +20666,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR CILUBA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265463+00:00"
+   "last_seen": "2026-12-18T21:27:16.579141+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-lapprenant-_-Ciluba-CRS-N2.pdf": {
    "ok": true,
@@ -20669,7 +20674,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT CILUBA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265464+00:00"
+   "last_seen": "2026-12-18T21:27:16.579142+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Francais-CRS-N2.pdf": {
    "ok": true,
@@ -20677,7 +20682,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT FRANCAIS",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265465+00:00"
+   "last_seen": "2026-12-18T21:27:16.579144+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Francais-CRS-N2.pdf": {
    "ok": true,
@@ -20685,7 +20690,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR FRANCAIS",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265466+00:00"
+   "last_seen": "2026-12-18T21:27:16.579146+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-lapprenant-_-Francais-CRS-N2.pdf": {
    "ok": true,
@@ -20693,7 +20698,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT FRANCAIS",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265467+00:00"
+   "last_seen": "2026-12-18T21:27:16.579147+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Kiswahili-CRS-N2.pdf": {
    "ok": true,
@@ -20701,7 +20706,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT KISWAHILI",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265468+00:00"
+   "last_seen": "2026-12-18T21:27:16.579149+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Kiswahili-CRS-N2.pdf": {
    "ok": true,
@@ -20709,7 +20714,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR KISWAHILI",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265469+00:00"
+   "last_seen": "2026-12-18T21:27:16.579151+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-lapprenant-_-Kiswahili-CRS-N2.pdf": {
    "ok": true,
@@ -20717,7 +20722,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT KISWAHILI",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265470+00:00"
+   "last_seen": "2026-12-18T21:27:16.579152+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-lapprenant-_-Lingala-CRS-N2.pdf": {
    "ok": true,
@@ -20725,7 +20730,7 @@
    "status": "ok",
    "label": "CAHIER DE L’APPRENANT LINGALA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265471+00:00"
+   "last_seen": "2026-12-18T21:27:16.579154+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-leducateur-_-Lingala-CRS-N2.pdf": {
    "ok": true,
@@ -20733,7 +20738,7 @@
    "status": "ok",
    "label": "GUIDE DE L’EDUCATEUR LINGALA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265471+00:00"
+   "last_seen": "2026-12-18T21:27:16.579156+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-lapprenant-_-Lingala-CRS-N2.pdf": {
    "ok": true,
@@ -20741,7 +20746,7 @@
    "status": "ok",
    "label": "LIVRET DE L’APPRENANT LINGALA",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265472+00:00"
+   "last_seen": "2026-12-18T21:27:16.579157+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-1e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20749,7 +20754,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 1ère Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265473+00:00"
+   "last_seen": "2026-12-18T21:27:16.579159+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_1e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20757,7 +20762,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 1ère Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265474+00:00"
+   "last_seen": "2026-12-18T21:27:16.579161+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-1e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20765,7 +20770,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 1ère Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265475+00:00"
+   "last_seen": "2026-12-18T21:27:16.579162+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_1e-Annee-Francais-oral.pdf": {
    "ok": true,
@@ -20773,7 +20778,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant : 1ère Année Français",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265476+00:00"
+   "last_seen": "2026-12-18T21:27:16.579164+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-1e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20781,7 +20786,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 1ère Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265477+00:00"
+   "last_seen": "2026-12-18T21:27:16.579166+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_1e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20789,7 +20794,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 1ère Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265478+00:00"
+   "last_seen": "2026-12-18T21:27:16.579167+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-1e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20797,7 +20802,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 1ère Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265478+00:00"
+   "last_seen": "2026-12-18T21:27:16.579169+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_1e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20805,7 +20810,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 1ère Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265479+00:00"
+   "last_seen": "2026-12-18T21:27:16.579171+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-1e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20813,7 +20818,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 1ère Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265480+00:00"
+   "last_seen": "2026-12-18T21:27:16.579172+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-2e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20821,7 +20826,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 2ème Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265481+00:00"
+   "last_seen": "2026-12-18T21:27:16.579174+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_2e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20829,7 +20834,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 2ème Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265482+00:00"
+   "last_seen": "2026-12-18T21:27:16.579176+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-2e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20837,7 +20842,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 2ème Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265483+00:00"
+   "last_seen": "2026-12-18T21:27:16.579178+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_2e-Annee-Francais-oral.pdf": {
    "ok": true,
@@ -20845,7 +20850,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 2ème Année Français",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265484+00:00"
+   "last_seen": "2026-12-18T21:27:16.579180+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-2e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20853,7 +20858,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 2ème Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265485+00:00"
+   "last_seen": "2026-12-18T21:27:16.579182+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_2e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20861,7 +20866,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 2ème Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265486+00:00"
+   "last_seen": "2026-12-18T21:27:16.579183+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-2e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20869,7 +20874,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 2ème Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265487+00:00"
+   "last_seen": "2026-12-18T21:27:16.579185+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-2e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20877,7 +20882,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 2ème Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265488+00:00"
+   "last_seen": "2026-12-18T21:27:16.579187+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_2e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20885,7 +20890,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 2ème Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265489+00:00"
+   "last_seen": "2026-12-18T21:27:16.579189+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-2e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20893,7 +20898,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 2ème Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265490+00:00"
+   "last_seen": "2026-12-18T21:27:16.579191+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-3e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20901,7 +20906,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 3ème Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265491+00:00"
+   "last_seen": "2026-12-18T21:27:16.579193+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_3e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20909,7 +20914,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 3ème Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265492+00:00"
+   "last_seen": "2026-12-18T21:27:16.579194+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-3e-Annee-Ciluba.pdf": {
    "ok": true,
@@ -20917,7 +20922,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 3ème Année Ciluba",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265492+00:00"
+   "last_seen": "2026-12-18T21:27:16.579196+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-3e-Annee-Francais.pdf": {
    "ok": true,
@@ -20925,7 +20930,7 @@
    "status": "ok",
    "label": "Cahier l’élève: 3ème Année Français",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265493+00:00"
+   "last_seen": "2026-12-18T21:27:16.579198+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_3e-Annee-Francais.pdf": {
    "ok": true,
@@ -20933,7 +20938,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 3ème Année Français",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265494+00:00"
+   "last_seen": "2026-12-18T21:27:16.579199+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-3e-Annee-Francais.pdf": {
    "ok": true,
@@ -20941,7 +20946,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 3ème Année Français",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265495+00:00"
+   "last_seen": "2026-12-18T21:27:16.579201+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-3e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20949,7 +20954,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 3ème Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265496+00:00"
+   "last_seen": "2026-12-18T21:27:16.579203+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_3e-Annee-Kiswahili.pdf": {
    "ok": true,
@@ -20957,7 +20962,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 3ème Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265497+00:00"
+   "last_seen": "2026-12-18T21:27:16.579204+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-3e-Annee-Kiswahili.pdf": {
    "ok": false,
@@ -20965,7 +20970,7 @@
    "status": "erreur 404 (fichier introuvable ou accès refusé)",
    "label": "Manuel de l’élève: 3ème Année Kiswahili",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265498+00:00"
+   "last_seen": "2026-12-18T21:27:16.579206+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cahier-de-leleve-_-3e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20973,7 +20978,7 @@
    "status": "ok",
    "label": "Cahier de l’élève : 3ème Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265499+00:00"
+   "last_seen": "2026-12-18T21:27:16.579208+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Guide-de-lenseignant-_3e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20981,7 +20986,7 @@
    "status": "ok",
    "label": "Guide de l’enseignant: 3ème Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265500+00:00"
+   "last_seen": "2026-12-18T21:27:16.579209+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Manuel-de-leleve-_-3e-Annee-Lingala.pdf": {
    "ok": true,
@@ -20989,7 +20994,7 @@
    "status": "ok",
    "label": "Manuel de l’élève: 3ème Année Lingala",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265501+00:00"
+   "last_seen": "2026-12-18T21:27:16.579211+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/CURRICULUM-LIVRABLE-SECRETARIAT-ADMINISTRATION.pdf": {
    "ok": true,
@@ -20997,7 +21002,7 @@
    "status": "ok",
    "label": "CURRICULUM NATIONAL DES HUMANITES TECHNIQUES COMMERCIALES : SECRETARIAT ADMINISTRATION",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265502+00:00"
+   "last_seen": "2026-12-18T21:27:16.579213+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/EDUCATION-CIVIQUE-ET-MORALE-PRIMAIRE.pdf": {
    "ok": true,
@@ -21005,7 +21010,7 @@
    "status": "ok",
    "label": "EDUCATION CIVIQUE ET MORALE PRIMAIRE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265502+00:00"
+   "last_seen": "2026-12-18T21:27:16.579214+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/EDUCATION-CIVIQUE-ET-MORALE-SECONDAIRE.pdf": {
    "ok": true,
@@ -21013,7 +21018,7 @@
    "status": "ok",
    "label": "EDUCATION CIVIQUE ET MORALE SECONDAIRE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265503+00:00"
+   "last_seen": "2026-12-18T21:27:16.579216+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/ELECTRICITE.pdf": {
    "ok": true,
@@ -21021,7 +21026,7 @@
    "status": "ok",
    "label": "ELECTRICITE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265504+00:00"
+   "last_seen": "2026-12-18T21:27:16.579218+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/ELECTRONIQUE.pdf": {
    "ok": true,
@@ -21029,7 +21034,7 @@
    "status": "ok",
    "label": "ELECTRONIQUE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265505+00:00"
+   "last_seen": "2026-12-18T21:27:16.579220+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/GEOGRAPHIE.pdf": {
    "ok": true,
@@ -21037,7 +21042,7 @@
    "status": "ok",
    "label": "GEOGRAPHIE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265506+00:00"
+   "last_seen": "2026-12-18T21:27:16.579221+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/HISTOIRE.pdf": {
    "ok": true,
@@ -21045,7 +21050,7 @@
    "status": "ok",
    "label": "HISTOIRE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265508+00:00"
+   "last_seen": "2026-12-18T21:27:16.579223+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/INFORMATIQUE-ENSEIGEMENT-PRIMAIRE.pdf": {
    "ok": true,
@@ -21053,7 +21058,7 @@
    "status": "ok",
    "label": "INFORMATIQUE ENSEIGEMENT PRIMAIRE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265509+00:00"
+   "last_seen": "2026-12-18T21:27:16.579225+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/INFORMATIQUE-ENSEIGNEMENT-SECONDAIRE.pdf": {
    "ok": true,
@@ -21061,7 +21066,7 @@
    "status": "ok",
    "label": "INFORMATIQUE ENSEIGNEMENT SECONDAIRE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265510+00:00"
+   "last_seen": "2026-12-18T21:27:16.579227+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/PETROCHIMIE.pdf": {
    "ok": true,
@@ -21069,7 +21074,7 @@
    "status": "ok",
    "label": "PETROCHIMIE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265511+00:00"
+   "last_seen": "2026-12-18T21:27:16.579228+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/POLITIQUE-MANUELS-SCOLAIRES-VALIDEE-28.02.2017.pdf": {
    "ok": true,
@@ -21077,7 +21082,7 @@
    "status": "ok",
    "label": "POLITIQUE MANUELS SCOLAIRES",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265512+00:00"
+   "last_seen": "2026-12-18T21:27:16.579230+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/PSYCHOPEDAGOGIE.pdf": {
    "ok": true,
@@ -21085,7 +21090,7 @@
    "status": "ok",
    "label": "PSYCHOPEDAGOGIE",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265513+00:00"
+   "last_seen": "2026-12-18T21:27:16.579232+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/RECUEIL-DE-NORMES-DE-LENSEIGNEMENT-PRESCOLAIRE-EN-REPUBLIQUE-DEMOCRATIQUE-DU-CONGO-06.06.2022-FINAL.pdf": {
    "ok": true,
@@ -21093,7 +21098,7 @@
    "status": "ok",
    "label": "RECUEIL DE NORMES DE L’ENSEIGNEMENT PRESCOLAIRE EN RÉPUBLIQUE DÉMOCRATIQUE DU CONGO (Final)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265514+00:00"
+   "last_seen": "2026-12-18T21:27:16.579234+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/Curriculum-Commerciale-et-Gestion.pdf": {
    "ok": true,
@@ -21101,7 +21106,7 @@
    "status": "ok",
    "label": "CURRICULUM – COMMERCIALE ET GESTION",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265515+00:00"
+   "last_seen": "2026-12-18T21:27:16.579236+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/Normes-architecturales-et-de-fonctionnement-dun-resume_rapport_final_2017.pdf": {
    "ok": true,
@@ -21109,7 +21114,7 @@
    "status": "ok",
    "label": "NORMES ARCHITECTURALES ET DE FONCTIONNEMENT (Résumé Rapport Final_2017)",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265517+00:00"
+   "last_seen": "2026-12-18T21:27:16.579237+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/IFADEM_RDC-Kinshasa-livret_No-1_Enseigner-la-Langue-Nationale.pdf": {
    "ok": true,
@@ -21117,7 +21122,7 @@
    "status": "ok",
    "label": "IFADEM-RDC-Livret_No 1_Enseigner la Langue Nationale",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265518+00:00"
+   "last_seen": "2026-12-18T21:27:16.579239+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/IFADEM_RDC-Kinshasa-Livret_No-2_BILINGUISME.pdf": {
    "ok": true,
@@ -21125,7 +21130,7 @@
    "status": "ok",
    "label": "IFADEM-RDC-Livret_No 2_BILINGUISME",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265519+00:00"
+   "last_seen": "2026-12-18T21:27:16.579241+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/IFADEM_RDC-Kinshasa-Livret_2-Competences-Production-Orales.pdf": {
    "ok": true,
@@ -21133,7 +21138,7 @@
    "status": "ok",
    "label": "IFADEM-RDC-Livret 2: Competences-Production-Orales",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265521+00:00"
+   "last_seen": "2026-12-18T21:27:16.579243+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/IFADEM_RDC-Kinshasa-Livret_3-Competences-Comprehension-Production-Ecrites.pdf": {
    "ok": true,
@@ -21141,7 +21146,7 @@
    "status": "ok",
    "label": "IFADEM-RDC-Livret 3: Competences-Comprehension-Production-Ecrites",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265521+00:00"
+   "last_seen": "2026-12-18T21:27:16.579244+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2023/06/IFADEM_RDC-Kinshasa-Livret_4-Nouveau-Programme-Enseignement-Primaire.pdf": {
    "ok": true,
@@ -21149,7 +21154,7 @@
    "status": "ok",
    "label": "IFADEM-RDC-Livret 4-Nouveau Programme Enseignement Primaire",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265522+00:00"
+   "last_seen": "2026-12-18T21:27:16.579246+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2024/01/ARRETE-DE-CREATION-HPR.pdf": {
    "ok": true,
@@ -21157,7 +21162,7 @@
    "status": "ok",
    "label": "ARRETE DE CREATION DES HUMANITES PEDAGOGIQUES RENOVEES",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265523+00:00"
+   "last_seen": "2026-12-18T21:27:16.579248+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2024/01/ARRETE-DE-MISE-EN-OEUVRE-HPR.pdf": {
    "ok": true,
@@ -21165,7 +21170,7 @@
    "status": "ok",
    "label": "ARRETE DE MISE EN OEUVRE DES HUMANITES PEDAGOGIQUES RENOVEES",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265524+00:00"
+   "last_seen": "2026-12-18T21:27:16.579249+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2024/01/PROGRAMME-HPR.pdf": {
    "ok": true,
@@ -21173,7 +21178,7 @@
    "status": "ok",
    "label": "​Programme de formation de l’option transitoire pour la formation initiale des Enseignant (e)s des six premières années ",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265525+00:00"
+   "last_seen": "2026-12-18T21:27:16.579251+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2024/01/ARRETE-DE-CREATION-IFME.pdf": {
    "ok": true,
@@ -21181,7 +21186,7 @@
    "status": "ok",
    "label": "ARRETE DE CREATION DES INSTITUTS DE FORMATION AUX METIERS DE L’ENSEIGNEMENT EN RD CONGO",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265526+00:00"
+   "last_seen": "2026-12-18T21:27:16.579253+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2024/01/ARRETE-DE-MISE-EN-OEUVRE-IFME.pdf": {
    "ok": true,
@@ -21189,7 +21194,7 @@
    "status": "ok",
    "label": "ARRETE DE MISE EN OEUVRE DES INSTITUTS DE FORMATION AUX METIERS DE L’ENSEIGNEMENT EN RD CONGO",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265527+00:00"
+   "last_seen": "2026-12-18T21:27:16.579255+00:00"
   },
   "https://edu-nc.gouv.cd/wp-content/uploads/2024/01/PROGRAMME-IFME-VF.pdf": {
    "ok": true,
@@ -21197,7 +21202,7 @@
    "status": "ok",
    "label": "Programme de formation initiale des Enseignant(e)s des six premières années de l’Education de Base dans les Instituts de",
    "found_on": "https://edu-nc.gouv.cd/programmes-nationaux",
-   "last_seen": "2026-12-18T17:06:56.265528+00:00"
+   "last_seen": "2026-12-18T21:27:16.579256+00:00"
   },
   "https://edu-nc.gouv.cd/docs/1784539953_CALENDRIER SCOLAIRE 2026 – 2027 F-2_copy.pdf": {
    "ok": true,
@@ -21205,7 +21210,7 @@
    "status": "ok",
    "label": "Télécharger",
    "found_on": "https://edu-nc.gouv.cd/calendrier-scolaire",
-   "last_seen": "2026-12-18T17:07:01.582792+00:00"
+   "last_seen": "2026-12-18T21:27:24.124858+00:00"
   }
  },
  "menu_vide": false,
@@ -21403,7 +21408,7 @@
     "RAISSA MALU DINANGA"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:42.880681+00:00",
+   "last_checked": "2026-12-18T21:26:58.895797+00:00",
    "last_changed": "2026-11-25T11:15:40.279497+00:00"
   },
   "https://edu-nc.gouv.cd/ministere": {
@@ -21437,7 +21442,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:44.165905+00:00",
+   "last_checked": "2026-12-18T21:27:00.681080+00:00",
    "last_changed": "2026-11-25T11:15:41.605799+00:00"
   },
   "https://edu-nc.gouv.cd/secretariat-general": {
@@ -21505,7 +21510,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:45.718937+00:00",
+   "last_checked": "2026-12-18T21:27:02.112588+00:00",
    "last_changed": "2026-11-25T11:15:42.458232+00:00"
   },
   "https://edu-nc.gouv.cd/directions-et-services": {
@@ -21714,7 +21719,7 @@
     "Il est important de noter que la Direction de l’Administration Scolaire fonctionne sur base d’un plan d’actions opérationnel (PAO), évalué à la fin de chaque année. Pour l’année 2022-2023, 60% des objectifs fixés ont été"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:46.751475+00:00",
+   "last_checked": "2026-12-18T21:27:04.228101+00:00",
    "last_changed": "2026-11-25T11:15:43.535987+00:00"
   },
   "https://edu-nc.gouv.cd/provinces-educationnelles": {
@@ -21923,7 +21928,7 @@
     "SUD BANGA, (Lieu d'implantation : BANGA CENTRE)"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:48.601311+00:00",
+   "last_checked": "2026-12-18T21:27:05.941692+00:00",
    "last_changed": "2026-11-25T11:15:44.674246+00:00"
   },
   "https://edu-nc.gouv.cd/inspection-generale": {
@@ -22127,7 +22132,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:50.313485+00:00",
+   "last_checked": "2026-12-18T21:27:07.823308+00:00",
    "last_changed": "2026-11-25T11:15:45.731655+00:00"
   },
   "https://edu-nc.gouv.cd/cieas": {
@@ -22208,7 +22213,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:51.835304+00:00",
+   "last_checked": "2026-12-18T21:27:09.697026+00:00",
    "last_changed": "2026-11-25T11:15:46.593828+00:00"
   },
   "https://edu-nc.gouv.cd/documentation": {
@@ -22231,7 +22236,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:52.756262+00:00",
+   "last_checked": "2026-12-18T21:27:10.941119+00:00",
    "last_changed": "2026-11-25T11:15:47.471617+00:00"
   },
   "https://edu-nc.gouv.cd/systeme-educatif": {
@@ -22254,7 +22259,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:53.643999+00:00",
+   "last_checked": "2026-12-18T21:27:12.777555+00:00",
    "last_changed": "2026-11-25T11:15:48.270899+00:00"
   },
   "https://edu-nc.gouv.cd/niveaux": {
@@ -22287,7 +22292,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:54.581666+00:00",
+   "last_checked": "2026-12-18T21:27:14.747397+00:00",
    "last_changed": "2026-11-25T11:15:49.109182+00:00"
   },
   "https://edu-nc.gouv.cd/programmes-nationaux": {
@@ -22373,7 +22378,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:56.325444+00:00",
+   "last_checked": "2026-12-18T21:27:16.701062+00:00",
    "last_changed": "2026-11-25T11:15:50.073815+00:00"
   },
   "https://edu-nc.gouv.cd/valeurs-vision": {
@@ -22396,7 +22401,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:57.151964+00:00",
+   "last_checked": "2026-12-18T21:27:17.994214+00:00",
    "last_changed": "2026-11-25T11:15:50.821205+00:00"
   },
   "https://edu-nc.gouv.cd/epreuves-certificatives": {
@@ -22434,7 +22439,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:58.008723+00:00",
+   "last_checked": "2026-12-18T21:27:19.346397+00:00",
    "last_changed": "2026-11-25T11:15:51.619010+00:00"
   },
   "https://edu-nc.gouv.cd/tenasosp-enafep": {
@@ -22531,7 +22536,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:06:59.517090+00:00",
+   "last_checked": "2026-12-18T21:27:21.098401+00:00",
    "last_changed": "2026-11-25T11:15:53.006780+00:00"
   },
   "https://edu-nc.gouv.cd/exetat": {
@@ -22603,7 +22608,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:00.707406+00:00",
+   "last_checked": "2026-12-18T21:27:22.483638+00:00",
    "last_changed": "2026-11-25T11:15:53.900182+00:00"
   },
   "https://edu-nc.gouv.cd/calendrier-scolaire": {
@@ -22615,7 +22620,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:01.657739+00:00",
+   "last_checked": "2026-12-18T21:27:24.191641+00:00",
    "last_changed": "2026-11-25T11:15:54.683484+00:00"
   },
   "https://edu-nc.gouv.cd/bourses": {
@@ -22630,7 +22635,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:02.525486+00:00",
+   "last_checked": "2026-12-18T21:27:25.892300+00:00",
    "last_changed": "2026-11-25T11:15:55.450211+00:00"
   },
   "https://edu-nc.gouv.cd/orientation-scolaire": {
@@ -22703,7 +22708,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:03.408915+00:00",
+   "last_checked": "2026-12-18T21:27:27.700342+00:00",
    "last_changed": "2026-11-25T11:15:56.260967+00:00"
   },
   "https://edu-nc.gouv.cd/discipline-scolaire": {
@@ -22791,7 +22796,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:04.318119+00:00",
+   "last_checked": "2026-12-18T21:27:29.448017+00:00",
    "last_changed": "2026-11-25T11:15:57.076921+00:00"
   },
   "https://edu-nc.gouv.cd/bien-etre-protection": {
@@ -22877,7 +22882,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:05.230674+00:00",
+   "last_checked": "2026-12-18T21:27:31.258328+00:00",
    "last_changed": "2026-11-25T11:15:57.931064+00:00"
   },
   "https://edu-nc.gouv.cd/prevention-violences": {
@@ -22982,7 +22987,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:06.133008+00:00",
+   "last_checked": "2026-12-18T21:27:33.059774+00:00",
    "last_changed": "2026-11-25T11:15:58.802273+00:00"
   },
   "https://edu-nc.gouv.cd/communiques": {
@@ -23008,7 +23013,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:07.055642+00:00",
+   "last_checked": "2026-12-18T21:27:34.105776+00:00",
    "last_changed": "2026-11-25T11:15:59.651748+00:00"
   },
   "https://edu-nc.gouv.cd/locale/fr": {
@@ -23070,7 +23075,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:08.376013+00:00",
+   "last_checked": "2026-12-18T21:27:36.325809+00:00",
    "last_changed": "2026-11-25T11:16:01.017264+00:00"
   },
   "https://edu-nc.gouv.cd/locale/en": {
@@ -23132,7 +23137,7 @@
     "For any report or information related to national education and new citizenship, call 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:09.679132+00:00",
+   "last_checked": "2026-12-18T21:27:38.688023+00:00",
    "last_changed": "2026-11-25T11:16:03.072122+00:00"
   },
   "https://edu-nc.gouv.cd/contactez-nous": {
@@ -23162,7 +23167,7 @@
     "Pour toute dénonciation et autre information sur l’éducation nationale et nouvelle citoyenneté, appelez le 178"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:10.609845+00:00",
+   "last_checked": "2026-12-18T21:27:40.528097+00:00",
    "last_changed": "2026-11-25T11:16:03.882829+00:00"
   },
   "https://edu-nc.gouv.cd/politique-de-confidentialite": {
@@ -23229,7 +23234,7 @@
     "Email : contact@minepst.gouv.cd"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:11.448369+00:00",
+   "last_checked": "2026-12-18T21:27:41.681112+00:00",
    "last_changed": "2026-11-26T01:20:14.723661+00:00"
   },
   "https://edu-nc.gouv.cd/conditions-d-utilisation": {
@@ -23291,7 +23296,7 @@
     "Email : contact@minepst.gouv.cd"
    ],
    "broken": false,
-   "last_checked": "2026-12-18T17:07:12.360054+00:00",
+   "last_checked": "2026-12-18T21:27:42.605027+00:00",
    "last_changed": "2026-11-26T01:20:16.033063+00:00"
   }
  },
